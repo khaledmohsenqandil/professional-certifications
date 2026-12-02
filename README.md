@@ -39,7 +39,11 @@ Microsoft certifications covering cloud architecture, administration, and AI sol
   
 🔗 [View AWS Certifications & Badges](https://skillsprofile.skillbuilder.aws/user/khaledmohsenqandil/certification-badges)
 
+### AWS Academy & Training Badges
 
+- AWS Academy Graduate – Cloud Architecting
+- AWS Academy Graduate – Cloud Foundations
+- AWS Cloud Quest – Cloud Practitioner
 
 ---
 
