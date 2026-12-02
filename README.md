@@ -39,12 +39,6 @@ Microsoft certifications covering cloud architecture, administration, and AI sol
   
 🔗 [View AWS Certifications & Badges](https://skillsprofile.skillbuilder.aws/user/khaledmohsenqandil/certification-badges)
 
-### AWS Academy & Training Badges
-
-- AWS Academy Graduate – Cloud Architecting
-- AWS Academy Graduate – Cloud Foundations
-- AWS Cloud Quest – Cloud Practitioner
-
 ---
 
 ## 🖥️ Nutanix
@@ -59,8 +53,6 @@ Microsoft certifications covering cloud architecture, administration, and AI sol
 - [Nutanix Certified Professional – Credly](https://www.credly.com/badges/e23b8ec5-7cac-4816-8a69-a06b1b56a9db/public_url)
 - [Nutanix Certified Associate – Credly](https://www.credly.com/badges/46161787-61b8-4f1e-996e-30ee40aa80c3/public_url)
 
-📁 [View Nutanix Certificate Documents](./Nutanix/)
-
 ---
 
 ## 🌐 Huawei Cloud
@@ -71,20 +63,12 @@ Microsoft certifications covering cloud architecture, administration, and AI sol
 | HCIA – Cloud Service | May 2028 |
 | HCCDA – Tech Essentials | September 2028 |
 
-📁 [View Huawei Certificate Documents](./Huawei/)
+### Credential Verification
 
+🔗 [HCIP Certificate Collection](https://drive.google.com/file/d/1ZuCroRPw_VrsO7ilKhS4rSxoicE5kRwk/view?usp=drive_link) 
+🔗 [HCIA Certificate Collection](https://drive.google.com/file/d/1BqrXncYJWFNmlkJqR4ibR_YBoZd1aJBq/view?usp=drive_link)
 🔗 [HCCDA Certificate Collection](https://drive.google.com/drive/folders/1rk-Rna47pF8YaiHeABXzUmC1N6_sK7iA)
 
----
-
-## 📂 Certificate Documents
-
-For supporting certificate documents, visit the corresponding vendor folders:
-
-- [Microsoft](./Microsoft/)
-- [AWS](./AWS/)
-- [Nutanix](./Nutanix/)
-- [Huawei](./Huawei/)
 
 ---
 
